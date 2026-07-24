@@ -1,0 +1,25 @@
+.message {
+  display: grid;
+  gap: 0.45rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid rgba(185, 28, 28, 0.16);
+  border-radius: var(--radius-md);
+  background:
+    linear-gradient(180deg, rgba(185, 28, 28, 0.1), rgba(185, 28, 28, 0.05)),
+    rgba(255, 255, 255, 0.88);
+  color: #7f1d1d;
+  box-shadow: var(--shadow-sm);
+}
+
+.title {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 700;
+}
+
+.body {
+  margin: 0;
+  font-size: 0.93rem;
+  line-height: 1.5;
+  color: #991b1b;
+}
