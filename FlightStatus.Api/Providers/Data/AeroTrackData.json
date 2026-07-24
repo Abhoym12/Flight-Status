@@ -1,0 +1,67 @@
+[
+  {
+    "FlightNumber": "BA123",
+    "FlightDate": "2026-07-23",
+    "ProviderStatus": "ON_TIME",
+    "ScheduledDeparture": "2026-07-23T08:15:00+00:00",
+    "ScheduledArrival": "2026-07-23T10:30:00+00:00",
+    "ActualDeparture": "2026-07-23T08:10:00+00:00",
+    "ActualArrival": "2026-07-23T10:25:00+00:00",
+    "Terminal": "T1",
+    "Gate": "A12",
+    "DelayReason": null,
+    "LastUpdatedUtc": "2026-07-23T10:35:00+00:00"
+  },
+  {
+    "FlightNumber": "AI456",
+    "FlightDate": "2026-07-24",
+    "ProviderStatus": "DELAYED",
+    "ScheduledDeparture": "2026-07-24T14:00:00+00:00",
+    "ScheduledArrival": "2026-07-24T17:00:00+00:00",
+    "ActualDeparture": "2026-07-24T14:45:00+00:00",
+    "ActualArrival": null,
+    "Terminal": "T2",
+    "Gate": "B7",
+    "DelayReason": "Weather",
+    "LastUpdatedUtc": "2026-07-24T15:00:00+00:00"
+  },
+  {
+    "FlightNumber": "AA1001",
+    "FlightDate": "2026-07-25",
+    "ProviderStatus": "CANCELLED",
+    "ScheduledDeparture": "2026-07-25T06:30:00+00:00",
+    "ScheduledArrival": "2026-07-25T09:00:00+00:00",
+    "ActualDeparture": null,
+    "ActualArrival": null,
+    "Terminal": "T3",
+    "Gate": "C4",
+    "DelayReason": "Operational",
+    "LastUpdatedUtc": "2026-07-25T06:35:00+00:00"
+  },
+  {
+    "FlightNumber": "DL789",
+    "FlightDate": "2026-07-26",
+    "ProviderStatus": "DIVERTED",
+    "ScheduledDeparture": "2026-07-26T18:20:00+00:00",
+    "ScheduledArrival": "2026-07-26T21:40:00+00:00",
+    "ActualDeparture": "2026-07-26T18:45:00+00:00",
+    "ActualArrival": "2026-07-26T22:10:00+00:00",
+    "Terminal": "T4",
+    "Gate": "D2",
+    "DelayReason": "Air traffic",
+    "LastUpdatedUtc": "2026-07-26T22:15:00+00:00"
+  },
+  {
+    "FlightNumber": "BA123",
+    "FlightDate": "2026-07-23",
+    "ProviderStatus": "ON_TIME",
+    "ScheduledDeparture": "2026-07-23T08:15:00+00:00",
+    "ScheduledArrival": "2026-07-23T10:30:00+00:00",
+    "ActualDeparture": "2026-07-23T08:12:00+00:00",
+    "ActualArrival": "2026-07-23T10:27:00+00:00",
+    "Terminal": "T1",
+    "Gate": "A12",
+    "DelayReason": null,
+    "LastUpdatedUtc": "2026-07-23T10:40:00+00:00"
+  }
+]

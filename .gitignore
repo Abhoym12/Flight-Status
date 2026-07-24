@@ -1,0 +1,52 @@
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+.vs/
+*.swp
+*.swo
+*.cursor
+
+# --- Logs ---
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# --- .NET / Visual Studio ---
+bin/
+obj/
+TestResults/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.pdb
+*.apphost
+*.deps.json
+*.runtimeconfig.json
+*.dll
+*.exe
+*.nupkg
+*.snupkg
+
+# --- React / Vite ---
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.local
+
+# --- Workspace-specific generated output ---
+flight-status-ui/dist/
+flight-status-ui/node_modules/
+FlightStatus.Api/bin/
+FlightStatus.Api/obj/
+FlightStatus.Tests/bin/
+FlightStatus.Tests/obj/

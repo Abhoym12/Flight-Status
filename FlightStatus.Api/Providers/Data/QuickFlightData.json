@@ -1,0 +1,42 @@
+[
+  {
+    "FlightNumber": "BA123",
+    "FlightDate": "2026-07-23",
+    "ProviderStatus": "OK",
+    "ScheduledDeparture": "2026-07-23T08:15:00+00:00",
+    "ScheduledArrival": "2026-07-23T10:30:00+00:00",
+    "LastUpdatedUtc": "2026-07-23T10:30:00+00:00"
+  },
+  {
+    "FlightNumber": "AI456",
+    "FlightDate": "2026-07-24",
+    "ProviderStatus": "DELAYED",
+    "ScheduledDeparture": "2026-07-24T14:00:00+00:00",
+    "ScheduledArrival": "2026-07-24T17:00:00+00:00",
+    "LastUpdatedUtc": "2026-07-24T15:15:00+00:00"
+  },
+  {
+    "FlightNumber": "AA1001",
+    "FlightDate": "2026-07-25",
+    "ProviderStatus": "CANCELLED",
+    "ScheduledDeparture": "2026-07-25T06:30:00+00:00",
+    "ScheduledArrival": "2026-07-25T09:00:00+00:00",
+    "LastUpdatedUtc": "2026-07-25T06:40:00+00:00"
+  },
+  {
+    "FlightNumber": "UA999",
+    "FlightDate": "2026-07-27",
+    "ProviderStatus": "DIVERTED",
+    "ScheduledDeparture": "2026-07-27T19:00:00+00:00",
+    "ScheduledArrival": "2026-07-27T22:00:00+00:00",
+    "LastUpdatedUtc": "2026-07-27T19:05:00+00:00"
+  },
+  {
+    "FlightNumber": "BA123",
+    "FlightDate": "2026-07-23",
+    "ProviderStatus": "OK",
+    "ScheduledDeparture": "2026-07-23T08:15:00+00:00",
+    "ScheduledArrival": "2026-07-23T10:30:00+00:00",
+    "LastUpdatedUtc": "2026-07-23T10:25:00+00:00"
+  }
+]
